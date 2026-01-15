@@ -1,0 +1,14 @@
+/Users/jacksonstone/413RiderProjects/DiceRoll/bin/Debug/net10.0/DiceRoll
+/Users/jacksonstone/413RiderProjects/DiceRoll/bin/Debug/net10.0/DiceRoll.deps.json
+/Users/jacksonstone/413RiderProjects/DiceRoll/bin/Debug/net10.0/DiceRoll.runtimeconfig.json
+/Users/jacksonstone/413RiderProjects/DiceRoll/bin/Debug/net10.0/DiceRoll.dll
+/Users/jacksonstone/413RiderProjects/DiceRoll/bin/Debug/net10.0/DiceRoll.pdb
+/Users/jacksonstone/413RiderProjects/DiceRoll/obj/Debug/net10.0/DiceRoll.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jacksonstone/413RiderProjects/DiceRoll/obj/Debug/net10.0/DiceRoll.AssemblyInfoInputs.cache
+/Users/jacksonstone/413RiderProjects/DiceRoll/obj/Debug/net10.0/DiceRoll.AssemblyInfo.cs
+/Users/jacksonstone/413RiderProjects/DiceRoll/obj/Debug/net10.0/DiceRoll.csproj.CoreCompileInputs.cache
+/Users/jacksonstone/413RiderProjects/DiceRoll/obj/Debug/net10.0/DiceRoll.dll
+/Users/jacksonstone/413RiderProjects/DiceRoll/obj/Debug/net10.0/refint/DiceRoll.dll
+/Users/jacksonstone/413RiderProjects/DiceRoll/obj/Debug/net10.0/DiceRoll.pdb
+/Users/jacksonstone/413RiderProjects/DiceRoll/obj/Debug/net10.0/DiceRoll.genruntimeconfig.cache
+/Users/jacksonstone/413RiderProjects/DiceRoll/obj/Debug/net10.0/ref/DiceRoll.dll
